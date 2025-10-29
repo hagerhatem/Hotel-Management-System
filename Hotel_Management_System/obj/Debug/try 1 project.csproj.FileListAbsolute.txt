@@ -1,0 +1,45 @@
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\bin\Debug\try 1 project.exe.config
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\bin\Debug\try 1 project.exe
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\bin\Debug\try 1 project.pdb
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.AssemblyReference.cache
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.SuggestedBindingRedirects.cache
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try_1_project.FormLogIn.resources
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try_1_project.Properties.Resources.resources
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.GenerateResource.cache
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.CoreCompileInputs.cache
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try 1 project.exe
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try 1 project.pdb
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try_1_project.FormDashboard.resources
+C:\Users\Hager Hatem\source\repos\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlAdmain.resources
+D:\Hager project\try 1 project\try 1 project\bin\Debug\try 1 project.exe.config
+D:\Hager project\try 1 project\try 1 project\bin\Debug\try 1 project.exe
+D:\Hager project\try 1 project\try 1 project\bin\Debug\try 1 project.pdb
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.AssemblyReference.cache
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.SuggestedBindingRedirects.cache
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.FormLogIn.resources
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.FormDashboard.resources
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.Properties.Resources.resources
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlAdmain.resources
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.GenerateResource.cache
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.CoreCompileInputs.cache
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try 1 project.exe
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try 1 project.pdb
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControCustomer.resources
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlRoom.resources
+D:\Hager project\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlReservation.resources
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.exe.config
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.exe
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.pdb
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.AssemblyReference.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.SuggestedBindingRedirects.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.FormLogIn.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.FormDashboard.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.Properties.Resources.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControCustomer.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlAdmain.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlReservation.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlRoom.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.GenerateResource.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.csproj.CoreCompileInputs.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.exe
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.pdb

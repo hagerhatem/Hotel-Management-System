@@ -1,0 +1,36 @@
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.exe.config
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.exe
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.pdb
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\AMRConnector.dll
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Hotel_Management_System.csproj.AssemblyReference.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Hotel_Management_System.csproj.SuggestedBindingRedirects.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.FormLogIn.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.FormDashboard.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.Properties.Resources.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControCustomer.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlAdmain.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlReservation.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlRoom.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Hotel_Management_System.csproj.GenerateResource.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Hotel_Management_System.csproj.CoreCompileInputs.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Hotel_Management_System.csproj.CopyComplete
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.exe
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.pdb
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlDashboard.resources
+F:\Hotel-Boking-System Project\try 1 project\bin\Debug\try 1 project.exe.config
+F:\Hotel-Boking-System Project\try 1 project\bin\Debug\try 1 project.exe
+F:\Hotel-Boking-System Project\try 1 project\bin\Debug\try 1 project.pdb
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\Hotel_Management_System.csproj.AssemblyReference.cache
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.FormLogIn.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.FormDashboard.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.Properties.Resources.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.User_Control.UserControCustomer.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlAdmain.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlDashboard.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlReservation.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlRoom.resources
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\Hotel_Management_System.csproj.GenerateResource.cache
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\Hotel_Management_System.csproj.CoreCompileInputs.cache
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\Hotel_Ma.35818AF1.Up2Date
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try 1 project.exe
+F:\Hotel-Boking-System Project\try 1 project\obj\Debug\try 1 project.pdb

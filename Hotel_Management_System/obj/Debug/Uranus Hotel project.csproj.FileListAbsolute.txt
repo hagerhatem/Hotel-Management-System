@@ -1,0 +1,18 @@
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.exe.config
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.exe
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\try 1 project.pdb
+D:\Hager project without dash\try 1 project\try 1 project\bin\Debug\AMRConnector.dll
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Uranus Hotel project.csproj.AssemblyReference.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Uranus Hotel project.csproj.SuggestedBindingRedirects.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.FormLogIn.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.FormDashboard.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.Properties.Resources.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControCustomer.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlAdmain.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlReservation.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try_1_project.User_Control.UserControlRoom.resources
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Uranus Hotel project.csproj.GenerateResource.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Uranus Hotel project.csproj.CoreCompileInputs.cache
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\Uranus Hotel project.csproj.CopyComplete
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.exe
+D:\Hager project without dash\try 1 project\try 1 project\obj\Debug\try 1 project.pdb
